@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pair Activity – GitHub Collaboration</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #24292f;
+            background-color: #f6f8fa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #24292f;
+            color: #ffffff;
+            padding: 1.5rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        nav a:hover {
+            background-color: #32383f;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 800px;
+            width: 90%;
+            margin: 2.5rem auto;
+            background: #ffffff;
+            padding: 2rem;
+            border: 1px solid #d0d7de;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            flex: 1;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            border-bottom: 1px solid #d0d7de;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            color: #1f2328;
+        }
+
+        /* Member Cards */
+        .members-container {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .member-card {
+            flex: 1;
+            min-width: 240px;
+            background-color: #f6f8fa;
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+            padding: 1.25rem;
+        }
+
+        .member-card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .member-card a {
+            display: inline-block;
+            margin-top: 0.75rem;
+            color: #0969da;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .member-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            color: #57606a;
+            border-top: 1px solid #d0d7de;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pair Activity – GitHub Collaboration</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <!-- Update href paths once individual profile pages are merged -->
+                <li><a href="member1.html">Member 1 Profile</a></li>
+                <li><a href="member2.html">Member 2 Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="purpose">
+            <h2>About This Project</h2>
+            <p>
+                Welcome to our collaborative homepage! The purpose of this webpage is to practice 
+                version control workflows using Git and GitHub. Through this activity, we are learning 
+                how to create branches, commit changes, open pull requests, resolve merge conflicts, 
+                and combine our individual work into a unified project.
+            </p>
+        </section>
+
+        <section id="members">
+            <h2>Group Members</h2>
+            <div class="members-container">
+                <div class="member-card">
+                    <h3>[Guadiz, Aldenn Dave A.]</h3>
+                    <p>Role / Section / Course</p>
+                    <a href="member1.html">View Profile &rarr;</a>
+                </div>
+                <div class="member-card">
+                    <h3>[Gamurot, Jeric Carl A.]</h3>
+                    <p>Role / Section / Course</p>
+                    <a href="member2.html">View Profile &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pair Activity – GitHub Collaboration</p>
+    </footer>
+
+</body>
+</html>
